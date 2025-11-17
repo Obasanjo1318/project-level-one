@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+            overflow-x: hidden;
+            width: 100vw;
+        }
+        .hell {
+            background: linear-gradient(90deg, blue, darkblue);
+            height: 30px;
+            min-width: 100px;
+            width: auto;
+        }
+        .hell1 {
+            min-width: 80px;
+            height: 32px;
+            width: auto;
+        }
+        .hell1:hover {
+            background-color: #E0EAFF;
+        }
+        .dropdown:hover .dropdown-menu {
+            display: block !important;
+        }
+        .what {
+            background-image: url(./Images/imgi_104_pro_marketing_banner_2x.webp);
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .well {
+        margin-top: 10vh !important;
+        }
+        .well:hover {
+        margin-top: 6vh !important;
+        cursor: pointer;
+        transition: 0.2s;
+        }
+
+        .how {
+            background-image: url(./Images/videoimage1.webp);
+            background-position: center;
+            background-size: cover;
+            cursor: pointer;
+        }
+        .overlay {
+            width: 35vw;
+            height: 45vh;
+            background-color: black;
+            opacity: 0.4;
+            border-top-left-radius: 20px;
+            border-bottom-left-radius: 20px;
+            display: none;
+        }
+        .how:hover .overlay{
+            display: block;
+        }
+        .hello1 {
+            background-image: url(./Images/videoimage2.webp);
+            position: relative;
+            
+        }
+        .hello2 {
+            background-image: url(./Images/videoimage3.webp);
+        }
+        .cap {
+            width: 100vw;
+            min-height: 100vh;
+            background: linear-gradient(130deg, white, #F6F9FF);
+        }
+        .head {
+            width: 100vw;
+            min-height: 120vh;
+            background-color: #F3F7FF;
+        }
+        .not {
+            background-image: url(./Images/videoimage4.webp);
+            background-position: center;
+            background-size: cover;
+            cursor: pointer;
+        }
+        .over {
+            width: 35vw;
+            height: 45vh;
+            background-color: black;
+            opacity: 0.4;
+            border-top-left-radius: 20px;
+            border-bottom-left-radius: 20px;
+            display: none;
+        }
+        .not:hover .over {
+            display: block;
+        }
+
+        .hello3 {
+            background-image: url(./Images/videoimage5.webp);
+        }
+        .hello4 {
+            background-image: url(./Images/videoimage6.webp);
+        }
+        .phone {
+            background-image: url(./Images/videoimage7.webp);
+            background-position: center;
+            background-size: cover;
+            cursor: pointer;
+        }
+        .over {
+            width: 35vw;
+            height: 45vh;
+            background-color: black;
+            opacity: 0.4;
+            border-top-left-radius: 20px;
+            border-bottom-left-radius: 20px;
+            display: none;
+        }
+        .phone:hover .over{
+            display: block;
+        }
+        .hello5 {
+            background-image: url(./Images/videoimage8.webp);
+        }
+        .hello6 {
+            background-image: url(./Images/videoimage9.webp);
+        }
+        .hello7 {
+            background-image: url(./Images/videoimage10.webp);
+        }
+        /* Responsive Styles */
+        @media (max-width: 991px) {
+            .container-fluid, .container {
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+            .navbar-brand img {
+                width: 60px !important;
+            }
+            .what span {
+                font-size: 40px !important;
+            }
+            .cap span {
+                font-size: 30px !important;
+            }
+            .well {
+                width: 90vw !important;
+                height: auto !important;
+                margin-bottom: 20px;
+            }
+            .mother > div {
+                flex-direction: column !important;
+                width: 95vw !important;
+                height: auto !important;
+            }
+            .how, .hello1, .hello2, .not, .hello3, .hello4, .phone, .hello5, .hello6, .hello7 {
+                width: 100% !important;
+                height: 200px !important;
+                border-radius: 20px !important;
+            }
+            .overlay, .over {
+                width: 100% !important;
+                height: 200px !important;
+            }
+            .d-flex.gap-4.container {
+                flex-direction: column !important;
+                gap: 1rem !important;
+            }
+        }
+        @media (max-width: 767px) {
+            .navbar-collapse {
+                background: #fff;
+                padding: 10px;
+            }
+            .what {
+                height: 40vh !important;
+            }
+            .what span {
+                font-size: 24px !important;
+            }
+            .cap span, .head span {
+                font-size: 20px !important;
+            }
+            .well, .mother > div, .bg-white.rounded-4.d-flex {
+                width: 100vw !important;
+                height: auto !important;
+                flex-direction: column !important;
+            }
+            .progress, .progress-bar {
+                width: 90vw !important;
+            }
+            .d-flex {
+                flex-direction: column !important;
+                gap: 1rem !important;
+            }
+            .rounded-4 {
+                width: 95vw !important;
+                height: auto !important;
+            }
+            .btn {
+                width: 100% !important;
+                margin-bottom: 10px;
+            }
+            .footer .d-flex {
+                flex-direction: column !important;
+                gap: 1rem !important;
+            }
+        }
+        .pro {
+            background-image: url(./Images/harbor.webp);
+            background-position: center;
+            background-size: cover;
+            cursor: pointer;
+        }
+        .me {
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            background-color: black;
+            opacity: 0.4;
+            display: none;
+        }
+        .pro:hover  .me {
+            display: block;
+        }
+        .wide1 {
+            background-image: url(./Images/danny.webp);
+        }
+        .wide2 {
+            background-image: url(./Images/kate.webp);
+        }
+        .wide3 {
+            background-image: url(./Images/silverstag.webp);
+        }
+        .wide4 {
+            background-image: url(./Images/ulysses.webp);
+        }
+        .wide5 {
+            background-image: url(./Images/alexandra.webp);
+        }
+        .wide6 {
+            background-image: url(./Images/tiago.webp);
+        }
+        .wide7 {
+            background-image: url(./Images/dirty.webp);
+        }
+        .wide8 {
+            background-image: url(./Images/maria.webp);
+        }
+        .wide9 {
+            background-image: url(./Images/chloe.webp);
+        }
+    </style>
+    </style>
+
+</head>
+<body>
+<!-- nav start -->
+<nav class="ps-3 pe-3 navbar navbar-expand-lg bg-white position-sticky top-0" style="z-index: 100;">
+<div class="container-fluid">
+    <a class="navbar-brand px-lg-2   d-flex align-self-center" href="#"><img src="Images/download (24).svg" alt="" width="90rem" ></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex gap-2">
+        <li class="nav-item">
+            <a class="nav-link active text-black fw-semibold" aria-current="page" href="Behance.html">Explore</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link text-black fw-semibold" href="#">Find Jobs</a>
+        </li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-black fw-semibold" href="hire.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Hire Freelancers
+        </a>
+        <ul class="dropdown-menu real">
+        <li><a class="dropdown-item fw-semibold"href="#">My Freelace Projects</a></li>
+        <li><a class="dropdown-item fw-semibold" href="#">Find Creatives</a></li>
+        <li><a class="dropdown-item fw-semibold" href="#">Hiring on Behance</a></li>
+        <li><a class="dropdown-item fw-semibold" href="#">New Behance project</a></li>
+        <li><hr class="dropdown-divider"></li>
+        <li><a class="dropdown-item text-secondary" style="font-size: 12px;" href="#">Logo Designers</a></li>
+        <li><a class="dropdown-item text-secondary" style="font-size: 12px;" href="#">Brand Designers</a></li>
+        <li><a class="dropdown-item text-secondary" style="font-size: 12px;" href="#">website Designers</a></li>
+        <li><a class="dropdown-item text-secondary" style="font-size: 12px;" href="#">Illustrators</a></li>
+        <li><a class="dropdown-item text-secondary" style="font-size: 12px;" href="#">Social Media Designers</a></li>
+        </ul>
+        </li>
+        <li class="nav-item">
+            <span class="nav-link active text-black fw-lighter text-secondary" aria-current="page" href="#">|</span>
+        </li>
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-black fw-semibold" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Career Resources
+        </a>
+        <ul class="dropdown-menu">
+            <li><a class="dropdown-item fw-semibold" href="#">Overview</a></li>
+            <li><a class="dropdown-item fw-semibold" href="#">Career Guides</a></li>
+            <li><a class="dropdown-item fw-semibold" href="#">Commissioned projects</a></li>
+            <li><a class="dropdown-item fw-semibold" href="#">Creative Apprentice</a></li>
+            
+        </ul>
+        </li>
+    </ul>
+    <form class="d-flex" role="search">
+        <img src="./Icon/proicons--search.png" alt=""
+        class="position-absolute top-50 translate-middle-y ms-3" width="20rem">
+        <input class="form-control me-2 ps-5 py-2 border-0 bg-secondary-subtle rounded-pill" 
+        style="width: 30vw;" type="search" placeholder="Search..." aria-label="Search"/>
+    </form>
+    <button class=" hell rounded-pill border border-0 text-white ms-4">Start Free Trial</button>
+    <button class=" hell1 rounded-pill border-0 text-primary fw-semibold ms-2" >Sign In</button>
+    <button class="d-flex align-items-center mx-1 border border-0 bg-white adop">
+        <img src="./Images/download (1).svg" alt=""width="20rem" class="mx-2">
+            <li class="nav-item dropdown">
+            <a class="nav-link text-black fw-semibold"  href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Adobe
+        </a>
+        <div class="dropdown-menu py-3" style="margin-left: -30vw !important; margin-top: 12px; width: 33vw; height: 44vh;">
+            <div class="d-flex container border border-1 border-secondary rounded-3" style="width: 30vw; height: 9vh; background-color: rgb(223, 241, 247); justify-content: space-around; align-items: center;">
+                <div class="" style="">
+                <img src="./Icon/mage--adobe.png" alt="" width="20rem">
+                </div>
+                <div><span class="text-primary fw-bold" style="padding-right: 80px;">Go to Adobe.com <br>
+                <small class="fw-semibold" style="font-size: small;">Access your apps, services, files, and more</small>
+                </span>
+                </div>
+                <div>
+                <img class="" src="./Icon/cil--arrow-right.png" alt="" width="">
+                </div>
+            </div>
+            <div class="d-flex container border border-1 border-secondary rounded-3 container my-2" style="width: 30vw; height: 9vh; background-color: rgb(223, 241, 247); justify-content: space-around; align-items: center;">
+                <div class="" style="">
+                    <img src="./Images/download (1).svg" alt="" width="20rem">
+                </div>
+                <div><span class="text-primary fw-bold pe-1">Get Adobe express free <br>
+                <small class="fw-semibold" style="font-size: small;">Quickly make content from thousands of free templates</small>
+                </span>
+                </div>
+                <div>
+                    <img class="" src="./Icon/cil--arrow-right.png" alt="" width="">
+                </div>
+            </div>
+            <div class="d-flex container border border-1 border-secondary rounded-3 container my-2" style="width: 30vw; height: 9vh; background-color: rgb(223, 241, 247); justify-content: space-around; align-items: center;">
+                <div class="" style="">
+                    <img src="./Images/download (9).svg" alt="" width="20rem">
+                </div>
+                <div><span class="text-primary fw-bold pe-3">30-days free trial of adobe stock <br>
+                <small class="fw-semibold" style="font-size: small;">835m+assets, plus edit with ease using generative AI</small>
+                </span>
+                </div>
+                <div>
+                    <img class="" src="./Icon/cil--arrow-right.png" alt="" width="">
+                </div>
+            </div>
+            <div class="d-flex container border border-1 border-secondary rounded-3 container" style="width: 30vw; height: 9vh; background-color: rgb(223, 241, 247); justify-content: space-around; align-items: center;">
+                <div class="" style="">
+                    <img src="./Images/download.svg" alt="" width="20rem">
+                </div>
+                <div><span class="text-primary fw-bold pe-3">7 days free trial of behance pro <br>
+                <small class="fw-semibold" style="font-size: small;">Supercharge your creative career with behacne pro</small>
+                </span>
+                </div>
+                <div>
+                    <img class="" src="./Icon/cil--arrow-right.png" alt="" width="">
+                </div>
+            </div>
+        </div>
+        </li>
+    </button>
+    </div>
+</div>
+</nav>
+<!-- nav end -->
+<div class="what text-center" style="width: 100vw; height: 80vh;">
+<div style="padding-top: 100px;">
+    <span class="text-white fw-bold lh-1" style="font-size: 80px;">
+        Accelerate Your Creative <br>
+        Career with Behance Pro
+    </span>
+    <p class="text-white fs-4 fw-semibold pt-3">
+        Take your career further with tools designed to showcase your <br>
+        creativity, reach more people, and earn more—all in one place.
+    </p>
+</div>
+    <div class="mt-5 d-flex justify-content-center gap-2">
+        <button class="rounded-pill border border-0 btn bg-white fw-bold">Start Free Trials</button>
+        <button class="rounded-pill btn border border-secondary text-white fw-bold">Compare Plans</button>
+    </div>
+</div>
+<div class="cap">
+    <small class="d-flex justify-content-end text-secondary pe-4">Art by
+        <a class=" text-secondary link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+        Sabyasachi Koley.
+        </a>
+    </small>
+    <span class="d-flex justify-content-center fw-bold pt-5" style="font-size: 60px;">Why upgrade to Pro?</span>
+    <div class="d-flex gap-4 container mt-4">
+    <!-- first -->
+    <div class="well border border-1 border-info rounded-4 text-center d-flex flex-column justify-content-center align-items-center" style="width: 30vw; min-width: 250px; height: 40vh; min-height: 200px;">
+            <div class="border border-1 border-secondary rounded-4 d-flex align-items-center justify-content-center" style="width: 18%; height: 11vh;">
+                <img src="Images/download (8).svg" alt="" width="40rem">
+            </div>
+            <p class="fw-bold fs-4 pt-3">Expand Your Reach</p>
+            <span class="fw-semibold">Reach More clients and collaborators and get your <br>
+            work seen by the right people at the right time</span> <br>
+            <button class="bg-white border border-0" style="color: blue;">Learn More </button>
+        </div>
+        <!-- second -->
+        <div class=" well border border-1 rounded-4 text-center d-flex flex-column justify-content-center align-items-center" style="width: 30vw;height: 40vh; border-color: #9AD099;">
+            <div class="border border-1 border-secondary rounded-4 d-flex justify-content-center align-items-center" style="width: 18%; height: 11vh;">
+                <img src="./Icon/fxemoji--moneybag.png" alt="" width="40rem">
+            </div>
+            <p class="fw-bold fs-4 pt-3">Grow Your Earnings</p>
+            <span class="fw-semibold">Get Exclusive Access to Premium Freelance jobs <br>
+            from top clients-with no platform fees</span> <br>
+            <button class="bg-white border border-0" style="color: #028901;">Learn More </button>
+        </div>
+        <!-- Third -->
+        <div class=" well border border-1 rounded-4 text-center d-flex flex-column justify-content-center align-items-center"  style="width: 30vw;height: 40vh; border-color: #E0A8E6;">
+            <div class="border border-1 border-secondary rounded-4 d-flex justify-content-center align-items-center" style="width: 18%; height: 11vh;">
+                <img src="./Icon/material-symbols-light--star-shine-outline.png" alt="" width="40rem">
+            </div>
+            <p class="fw-bold fs-4 pt-3">Stand Out From the Crowd</p>
+            <span class="fw-semibold">Showcase your unique brand with customization <br>
+            that match who you are as a creative</span> <br>
+            <button class="bg-white border border-0" style="color: #B125C0;">Learn More </button>
+        </div>
+    </div>
+    <div class="mt-5 d-flex justify-content-center gap-2">
+        <button class="rounded-pill border border-0 btn bg-black fw-bold text-white">Start Free Trials</button>
+        <button class="rounded-pill btn border text-black fw-bold">Compare Plans</button>
+    </div>
+</div>
+<div class="head" >
+        <div class="d-flex flex-column justify-content-center align-items-center" style="padding-top: 130px;">
+            <div class="border border-1 border-primary d-flex align-items-center justify-content-center bg-white" style="width: 5%; height: 10vh; border-radius: 20px;">
+                <img src="Images/download (8).svg" alt="" width="40rem">
+            </div>
+            <p class="fw-semibold fs-4 pt-3 text-primary">Expand Your Reach</p>
+            <span class="fw-bold text-center lh-1" style="font-size: 55px;">
+                Get your work seen by more clients <br>
+                <span>
+                and collaborators
+                </span>
+            </span>
+            <button class="rounded-pill border border-0 btn bg-black fw-bold text-white mt-5" style="width: 160px; height: 40px;">Start Free Trials</button>
+        </div>
+        <div class="mother d-flex flex-column justify-content-center align-items-center gap-5 mt-5">
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+            <div class="how d-flex align-items-center justify-content-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                <div class="overlay"></div>
+                <img class="position-absolute imgen1" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+            </div>
+
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <span class="fw-bold fs-5 ps-5">Boost your projects <br>
+                <span class="fs-6 fw-semibold">Highlight your best work and make sure it reaches <br>
+                the right eyes at the right time.</span>
+                </span>
+            </div>
+            </div>
+
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+            <div class="how hello1 d-flex align-items-center justify-content-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                <div class="overlay"></div>
+                <img class="position-absolute" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+            </div>
+            <div class="d-flex flex-column justify-content-center">
+                <span class="fw-bold fs-5 ps-5">See who's viewed your profile and projects <br>
+                <span class="fw-semibold fs-6">Get detailed insights on who's engaging with your <br>
+                work and how they found you, so you can follow up <br>
+                with potential clients and collaborators.</span>
+                </span>
+            </div>
+            </div>
+
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+            <div class="how hello2 d-flex justify-content-center align-items-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                <div class="overlay"></div>
+                <img class="position-absolute" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+            </div>
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <span class="fw-bold fs-5 ps-5">Get noticed <br>
+                <span class="fs-6 fw-semibold">Schedule your projects to publish at a set day/time <br>
+                    to get maximum engagement with your audience. <br>
+                </span>
+                </span>
+            </div>
+            </div>
+        </div>
+        <div class="d-flex justify-content-center" style="margin-top: 80px;">
+        <div class="rounded-4 d-flex" style="justify-content: space-around; align-items: center; width: 70vw; height: 25vh; background: linear-gradient(135deg, #006FFC, #0028C6);">
+            <h1 class="text-white fw-bold d-flex align-items-center justify-content-center" 
+            style="font-size: 70px; width: 15vw; height: 80px; border: 1px solid #67A4FE; 
+            border-top: none; border-bottom: none; border-left: none;">45%</h1>
+            <span class="fs-4 fw-semibold lh-sm" style="color: #BFCFFF; padding-right: 70px;">
+                Pro members see their views and <br>
+                engagement increase by an average of <br>
+                <span class="text-white">
+                45% in their first month
+                </span>
+            </span>
+            <button type="button" class="btn btn-light rounded-pill fw-bold" style="width: 160px; height: 40px;">Start Free Trial</button>
+        </div>
+        </div>
+</div>
+<div class="" style="width: 100vw; height: 270vh; background-color: #F4FAF4; margin-top: 0px;">
+        <div class="d-flex flex-column justify-content-center align-items-center" style="padding-top: 130px;">
+            <div class="border border-1 border-secondary d-flex align-items-center justify-content-center bg-white" style="width: 5%; height: 10vh; border-radius: 20px;">
+                <img src="Icon/fxemoji--moneybag.png" alt="" width="40rem">
+            </div>
+            <p class="fw-semibold fs-4 pt-3" style="color: #6EBB6E;">Earn More</p>
+            <span class="fw-bold text-center lh-1" style="font-size: 55px;">
+                Get access to more jobs and earn<br>
+                more with each job
+                </span>
+            </span>
+            <button class="rounded-pill border border-0 btn bg-black fw-bold text-white mt-5" style="width: 160px; height: 40px;">Start Free Trials</button>
+        </div>
+        <div class="mother d-flex flex-column justify-content-center align-items-center gap-5 mt-5">
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+            <div class="not d-flex justify-content-center align-items-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                <div class="over"></div>
+                <img class="position-absolute" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+            </div>
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <span class="fw-bold fs-5 ps-5">Confidently price your projects<br>
+                <span class="fs-6 fw-semibold">Expert tools designed to guide you on pricing<br>
+                projects as competitively as possible.</span>
+                </span>
+            </div>
+            </div>
+
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+            <div class="not hello3 d-flex justify-content-center align-items-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                <div class="over"></div>
+                <img class="position-absolute" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+            </div>
+            <div class="d-flex flex-column justify-content-center">
+                <span class="fw-bold fs-5 ps-5">Access exclusive freelance jobs<br>
+                <span class="fw-semibold fs-6">Receive weekly recommendations on freelance jobs <br>
+                work and how they found you, so you can follow up <br>
+                that are a best fit for you.</span>
+                </span>
+            </div>
+            </div>
+
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+            <div class="not hello4 d-flex justify-content-center align-items-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+            <div class="over"></div>
+                <img class="position-absolute" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+            </div>
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <span class="fw-bold fs-5 ps-5">0% Platform fees<br>
+                <span class="fs-6 fw-semibold">Other marketplaces will take up to 50% of what you<br>
+                    earn. With Behance Pro, not only will you pay no<br>
+                    platform fees. Neither will your clients.
+                </span>
+                </span>
+            </div>
+            </div>
+        </div>
+        <div class="d-flex justify-content-center" style="margin-top: 80px;">
+        <div class="rounded-4 d-flex" style="justify-content: space-around; align-items: center; width: 70vw; height: 25vh; background: linear-gradient(135deg, #1C9A19, #0A7707);">
+            <h1 class="text-white fw-bold d-flex align-items-center justify-content-center" 
+            style="font-size: 70px; width: 15vw; height: 80px; border: 1px solid #67A4FE; 
+            border-top: none; border-bottom: none; border-left: none;">4x</h1>
+            <span class="fs-4 fw-semibold lh-sm" style="color: #C0E1BF; padding-right: 70px;">
+                Pro members on average see <span class="text-white">4x the <br>
+                amount of job inquiries </span> and leads after <br>
+                subscribing to Behance Pro
+                </span>
+            </span>
+            <button type="button" class="btn btn-light rounded-pill fw-bold" style="width: 160px; height: 40px;">Start Free Trial</button>
+        </div>
+        </div>
+</div>
+
+<div class="" style="width: 100vw; height: 430vh; background-color: #FCF5FC;">
+        <div class="d-flex flex-column justify-content-center align-items-center" style="padding-top: 130px;">
+            <div class="border border-1  d-flex align-items-center justify-content-center bg-white" style="width: 5%; height: 10vh; border-radius: 20px; border-color: #CF77D8;">
+                <img src="Icon/material-symbols-light--star-shine-outline.png" alt="" width="40rem">
+            </div>
+            <p class="fw-semibold fs-4 pt-3" style="color: #B125C0;">Stand Out from the Crowd</p>
+            <span class="fw-bold text-center lh-1" style="font-size: 55px;">
+                Personalize your profile to<br>
+                showcase your unique brand
+                </span>
+            </span>
+            <button class="rounded-pill border border-0 btn bg-black fw-bold text-white mt-5" style="width: 160px; height: 40px;">Start Free Trials</button>
+        </div>
+        <div class="mother d-flex flex-column justify-content-center align-items-center gap-5 mt-5">
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+            <div class="phone d-flex justify-content-center align-items-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                <div class="over"></div>
+                <img class="position-absolute" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+            </div>
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <span class="fw-bold fs-5 ps-5">Go dark<br>
+                <span class="fs-6 fw-semibold">Give your profile a sleek, professional look with light<br>
+                and dark mode options to match your style.</span>
+                </span>
+            </div>
+            </div>
+
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+            <div class="phone hello5 d-flex justify-content-center align-items-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                <div class="over"></div>
+                <img class="position-absolute" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+            </div>
+            <div class="d-flex flex-column justify-content-center">
+                <span class="fw-bold fs-5 ps-5">Flexible organization<br>
+                <span class="fw-semibold fs-6">Organize your projects and services with custom<br>
+                sections, making it easy for clients to navigate and <br>
+                explore your work.</span>
+                </span>
+            </div>
+            </div>
+
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+            <div class="phone hello6 d-flex justify-content-center align-items-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                <div class="over"></div>
+                <img class="position-absolute" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+            </div>
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <span class="fw-bold fs-5 ps-5">Drive more engagement<br>
+                <span class="fs-6 fw-semibold">Show people the best way to engage with you by<br>
+                    adding a custom button to your profile and projects.
+                </span>
+                </span>
+            </div>
+            </div>
+            <div class="bg-white rounded-4 d-flex" style="width: 70vw; height: 45vh;">
+                <div class="phone hello7 d-flex justify-content-center align-items-center" style="width: 35vw; min-width: 200px; height: 45vh; min-height: 150px; border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                    <div class="over"></div>
+                <img class="position-absolute" src="./Icon/icon-park-solid--play.png" alt="" width="90rem">
+                </div>
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                <span class="fw-bold fs-5 ps-5">Your own custom website<br>
+                <span class="fs-6 fw-semibold">Your Pro membership includes full access to Adobe<br>
+                    Portfolio. Build up to 5 fully-branded websites with<br>
+                    free hosting and custom domains.
+                </span>
+                </span>
+            </div>
+            </div>
+        </div>
+        <div class="progress mx-5" role="progressbar" aria-label="Example 1px high" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" style="height: 1px; margin-top: 120px; background-color: #D9E6FF;">
+            <div class="progress-bar"></div>
+        </div>
+        <div class="" style="margin-top: 130px; margin-left: 60px;">
+            <span class="fw-semibold fs-4" style="color: #0055FA;">Success Stories</span> <br>
+            <p class="fw-bold lh-1 pt-3" style="font-size: 60px;">Creators like you are <br>
+            thriving with Behance Pro
+            </p>
+            <p class="fw-semibold fs-5 pt-2">Read more about how some of the world's best freelancers, art <br>
+                directors, and creatives use Behance Pro to grow their creative <br>
+                careers on  <a href="" class="text-black">our blog</a>.
+            </p>
+        </div>
+<div class=" w-100 d-flex gap-4 py-3 mx-5" style="min-width: 35vh; overflow-x: scroll; height: 60vh; scrollbar-width: none;">
+        <div class="card rounded-4 ps-4 pt-4 px-3 py-3 d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div class="">
+                <span class="" style="font-size: 18px;">Behance span Pro has been great. i have
+                noticed i am getting <span class="fw-bold">more serious 
+                freelance inquiries </span>  since signing up
+                for pro <br> <br>   
+                For me the best  feature is the no fees
+                on payment: that is a really big deal.
+                Most other marketplaces do a 50/50
+                split, but behance pays out a lot so
+                that was my main reason for going 
+                pro
+            </span>
+            </div>
+            <div>
+                <div class="d-flex align-items-center gap-2">
+                    <div class="pro" style="width:40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+                    </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Harbor Bickmore
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="card rounded-4 ps-4 pt-4 px-3 py-3 d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div>
+                <span style="font-size: 18px;">
+                    I have had Behance for more than ten
+                    years. I have seen so many features  
+                    and challenges all these years, and
+                    Behance Pro is <span class="fw-bold">a new gaint leap for
+                    the best creative platform</span>
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <div class=" pro wide1" style="width: 40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+
+                </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Danny Ivan
+                    </a>
+            </div>
+        </div>
+        <div class="card rounded-4 ps-4 pt-4 px-3 py-3 d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div>
+                <span style="font-size: 18px;">
+                    Behance has been <span class="fw-bold">my main source 
+                    of client this year.</span>  I love Behance 
+                    Pro, especially the analytics feature
+                    -it's great for tweaking my portfolio
+                    and hashtags
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <div class="pro wide2" style="width: 40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+
+                </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Kate Anto 
+                    </a>
+            </div>
+        </div>
+        <div class="card rounded-4 ps-4 pt-4 px-3 py-3  d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div>
+                <span style="font-size: 18px;">
+                    I upgraded for 0% platform fess, and 
+                    since then, selling assets on Behance 
+                    has Become one of <span class="fw-bold">my main sources
+                    of income </span>
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <div class="pro wide3" style="width: 40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+
+                </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    SiverStag Type Foundry
+                    </a>
+            </div>
+        </div>
+        <div class="card rounded-4 ps-4 pt-4 px-3 py-3 d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div>
+                <span style="font-size: 18px;">
+                    No Platform fees on project has
+                    saved us <span class="fw-bold">hundred of dollars on each project </span>
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <div class="pro wide4" style="width: 40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+                </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Ulysses Design Co
+                    </a>
+            </div>
+        </div>
+        <div class="card rounded-4 pt-4 ps-4 px-3 py-3 d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div>
+                <span style="font-size: 18px;">
+                    I have found the Behance Pro
+                    account to be incredibly beneficial.
+                    One of my favourite features is the 
+                    statistics tools which has provided
+                    <span class="fw-bold">Invaluable insights</span> into my
+                    audience's preferences and current 
+                    interests, which has guided my asset
+                    creation decisions.Additionally, the
+                    0% Platform Fees offered by 
+                    Behance pro is immensely helpful,
+                    and i highly appreciate this aspect.
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <div class="pro wide5" style="width: 40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+                </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Alexandra Pacheco
+                    </a>
+            </div>
+        </div>
+        <div class="card rounded-4 ps-4 pt-4 px-3 py-3  d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div>
+                <span style="font-size: 18px;">
+                    The Features that made me upgrade 
+                    without hesitation were the 0%
+                    Platform Fees and the And 
+                    Portfolio Website, these features are
+                    really useful to me. i've also noticed 
+                    that <span class="fw-bold">my views and leads have increased</span>
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <div class="pro wide6" style="width: 40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+                </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Tiago Leitao
+                    </a>
+            </div>
+        </div>
+        <div class="card rounded-4 ps-4 pt-4 px-3 py-3 d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div>
+                <span style="font-size: 18px;">
+                    The most Valuable asset of Behance
+                    Pro for us is the advance analytics
+                    feature These metrics, like search 
+                    terms, location and traffic sources
+                    help us identity <span class="fw-bold">where to focus our
+                    design efforts</span> for maximum impact.
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <div class="pro wide7" style="width: 40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+                </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Dirty Barn
+                    </a>
+            </div>
+        </div>
+        <div class="card rounded-4 ps-4 pt-4 px-3 py-3  d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div>
+                <span style="font-size: 18px;">
+                Since Upgrading to Behance pro 
+                increased Visibility has allowed me to
+                reach a broader audience and
+                <span class="fw-bold">attract more client and collaborators.</span>
+                The analytics feature help me find which of my
+                projects are resonating most with viewers,
+                helping me tailor my portfolio to 
+                showcase my stongest work 
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <div class="pro wide8" style="width: 40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+                </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Maria Baron 
+                    </a>
+            </div>
+        </div>
+        <div class="card rounded-4 ps-4 pt-4 px-3 py-3  d-flex flex-column justify-content-between" style="height: 55vh ; min-width: 27vw;">
+            <div>
+                <span style="font-size: 18px;">
+                    Behance pro has been <span class="fw-bold">Incredibly helpful</span>
+                    for me, especially with the detailed statistics 
+                    that allow me to track the performance of
+                    my work. The fact that there are no platform 
+                    fees for both the client and myself is 
+                    a significant advantage as well
+
+                </span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <div class="pro wide9" style="width: 40px; height: 40px; border-radius: 50px;">
+                        <div class="me"></div>
+                </div>
+                    <a class=" fw-bold text-black link-offset-2 link-offset-3-hover 
+                    link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Chloe Legoux
+                    </a>
+            </div>
+        </div>
+</div>
+<div style="height: 207vh; background-color: #FAFBFF; margin-top: 100px;">
+    <div class="d-flex flex-column justify-content-center align-items-center pt-5">
+        <span class="fw-bold " style="font-size: 60px;">Start your 7 day free trial today</span>
+        <p class="fw-semibold" style="font-size: 19px;">Take your Creative career to the next level by upgrading to Behance pro</p>
+    </div>
+    <div class="d-flex justify-content-center gap-5 mt-5">
+        <div class="rounded-4 border border-1  pt-4 bg-white" style="width: 65vh; height: 157vh; border-color: #DEE8FF; padding-left: 30px;">
+            <span class="fw-semibold fs-4">Behance</span>
+            <p class="fw-semibold">Foundational tools to showcase your work and <br>
+            find creative opportunities.</p>
+            <span class="fw-bold fs-3">Free</span>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Publish projects to showcase your work</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Discover and save inspiration</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Offer freelance services</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Send client proposals</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Sell assets</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Message others and connect with the community</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Access to our full-time job board</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Transact on Behance with 15-30% platform fees</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">See basic stats on your projects</p>
+            
+        </div>
+        <div class="rounded-4 border border-3 border-primary pt-4" style="width: 65vh; height: 157vh; padding-left: 30px;">
+            <span class="fw-semibold fs-4">Behance</span>
+            <p>High performance tools designed to help you stand out <br> and earn more.</p>
+            <span class="fw-bold fs-2">US$10.74/mo</span>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Publish projects to showcase your work</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Discover and save inspiration</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Offer freelance services</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Send client proposals</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Sell assets</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Message others and connect with the community</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Access to our full-time job board</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">0% platform fees on all transactions</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Advanced analytics on your profile and projects</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">See your top traffic sources and search terms</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Mark yourself as being available for work</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Exclusive recommended freelance jobs</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Promote your work to targeted audiences (Boost)</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Password protected projects and link-only projects</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Automatic project scheduling</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Search by image</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Profile personalization options including dark theme, customizable button, and sections</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Pricing guidance for freelance work</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Subscription to Adobe Portfolio (includes up to 5 websites)</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Pro badge</p>
+            <p class="d-flex align-items-center gap-2"><img src="./Icon/fluent-mdl2--check-mark (1).png" alt="">Understand your followers' interests</p>
+        <button type="button" class="btn btn-primary rounded-pill fw-semibold mt-3" style="width: 220px; height: 43px;">Start Your Free Trial</button>
+        </div>
+    </div>
+        <div class="progress" role="progressbar" aria-label="Example 1px high" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" style="height: 4px; margin-top: 70px; background: linear-gradient(90deg, blue, yellow, red,green);"></div>
+        <span class="d-flex justify-content-center pt-3"><span class="fw-bold pe-1">Upgrade to Behance Pro today:</span> Get advanced analytics, a custom portfolio website, and more features to grow your creative career.
+            <span class="text-primary fw-bold ps-2">Start your 7 day free trial</span>
+        </span>
+</div>
+<div style="height: 90vh; background-color: #191919;">
+        <div class="d-flex" style="padding-top: 110px;">
+            <div class="" style="width: 40vw; height: 50vh;">
+                <span class="text-white fw-bold ps-5 fs-1">Behance</span>
+            </div>
+            <div class="d-flex flex-column gap-3" style="width: 20vw; height: 50vh;">
+                <span class="text-white fw-bold fs-5">Built For Creatives</span>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Try Behance Pro
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Find Inspiration
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Get Hired
+                </a>
+                <a class="  fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Sell Creative Assets
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Sell Freelance Services 
+                </a>
+            </div>
+            <div class="d-flex flex-column gap-3" style="width: 20vw; height: 50vh;">
+                <span class="text-white fw-bold fs-5">Find Talent</span>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Post a Job
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Post a Job
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Graphic Designers
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Photographers
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Video Editors
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Web Designer
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Illustrators
+                </a>
+            </div>
+            <div class="d-flex flex-column gap-3" style="width: 20vw; height: 50vh;">
+                <span class="text-white fw-bold fs-5">Behance</span> 
+                <a class=" text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                About Behance
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Adobe Portfolio
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Download the App
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Blog
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Careers
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Help Center
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Contact us
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Login
+                </a>
+            </div>
+            <div class="d-flex flex-column gap-3" style="width: 20vw; height: 50vh;">
+                <span class="text-white fw-bold fs-5">Social</span>
+                <div>
+                    <img src="./Icon/mdi--instagram.png" alt="" width="20rem">
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    instagram
+                </a>
+                </div>
+                <div>
+                    <img src="./Icon/ant-design--twitter-circle-filled.png" alt="" width="20rem">
+                <a class="  fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Twitter
+                </a>
+                </div>
+                <div>
+                    <img src="./Icon/mdi--pinterest.png" alt="" width="20rem">
+                <a class="  fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    pinterest
+                </a>
+                </div>
+                <div>
+                    <img src="./Icon/ic--baseline-facebook (1).png" alt="" width="20rem">
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Facebook 
+                </a>
+                </div>
+                <div>
+                    <img src="./Icon/mdi--linkedin.png" alt="" width="20rem">
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                    Linkedln
+                </a>
+                </div>
+            </div>
+        </div>
+        <div class="progress mx-5" role="progressbar" aria-label="Example 1px high" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" style="height: 1px; margin-top: 90px; background-color: #707070;"></div>
+        <div class="d-flex justify-content-between mx-5 mt-5">
+            <div class="left d-flex align-items-center gap-4">
+                <span class="text-white fw-semibold d-flex align-items-center"> <img src="./Icon/lineicons--adobe.png" alt="">Adobe</span>
+                <span class="text-white">© 2025 Adobe Inc. All rights reserved.</span>
+            </div>
+            <div class="right d-flex gap-3">
+                <span class="text-white">English</span>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                TOU
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                privacy
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Community
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Cookie preferences
+                </a>
+                <a class=" fw-semibold text-white link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">
+                Do not sell or share my personal information
+                </a>
+            </div>
+        </div>
+</div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" 
+integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" 
+integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</html>
